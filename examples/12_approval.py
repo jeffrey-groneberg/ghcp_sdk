@@ -29,11 +29,10 @@ async def pre_tool_use(hook_input, invocation):
 
 
 def on_permission(request, invocation):
-    command = getattr(request, "full_command_text", "")
-    if command == "git status":
-        print(f"[approval] approved: {command}")
+    if getattr(request, "full_command_text", "") == "git status":
+        print("[approval] approved: git status")
         return PermissionDecisionApproveOnce()
-    print(f"[approval] rejected: {command}")
+    print("[approval] rejected:", getattr(request, "full_command_text", type(request).__name__))
     return PermissionDecisionReject(feedback="Not approved in this demo.")
 
 

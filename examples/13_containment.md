@@ -22,13 +22,16 @@ files = SandboxConfigUserPolicyFilesystem(denied_paths=[str(vault)])
 network = SandboxConfigUserPolicyNetwork(allow_outbound=False,
                                          allow_local_network=False)
 policy = SandboxConfigUserPolicy(filesystem=files, network=network)
-sandbox = SandboxConfig(enabled=sandbox_on, add_current_working_directory=True,
+sandbox = SandboxConfig(enabled=True, add_current_working_directory=True,
                         user_policy=policy)               # no allow_bypass
+if not sandbox_on:  # the control run: the same settings with the sandbox off
+    sandbox.enabled = False
 session = await client.create_session(
     working_directory=work,
     tools={"available_tools": ["builtin:bash"]},
     permissions={"on_request": PermissionHandler.approve_all,  # all calls
-                 "sandbox": sandbox}, ...)
+                 "sandbox": sandbox})
+session.on(on_event)
 ```
 
 - The session has only `bash`, and `approve_all` approves every call. Without

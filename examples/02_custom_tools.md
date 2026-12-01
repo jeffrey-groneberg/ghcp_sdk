@@ -14,7 +14,8 @@ python examples/02_custom_tools.py
 ## How it works
 
 ```python
-@define_tool(description="Failed tests of CI build", skip_permission=True)  # read-only
+# Read-only, so it needs no permission request; the data is fictional.
+@define_tool(description="Failed tests of CI build", skip_permission=True)
 async def get_failed_tests(params: BuildParams) -> dict:
     ...
 session = await client.create_session(tools={

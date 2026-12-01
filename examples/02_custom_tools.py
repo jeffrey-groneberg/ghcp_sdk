@@ -18,9 +18,10 @@ class BuildParams(BaseModel):
     build_id: int = Field(description="CI build number")
 
 
-@define_tool(description="Failed tests of CI build", skip_permission=True)  # read-only
+# Read-only, so it needs no permission request; the data is fictional.
+@define_tool(description="Failed tests of CI build", skip_permission=True)
 async def get_failed_tests(params: BuildParams) -> dict:
-    return {"build": params.build_id, "failed": ["test_login"],  # fictional demo data
+    return {"build": params.build_id, "failed": ["test_login"],
             "error": "TimeoutError: auth service timed out after 30 s"}
 
 

@@ -23,7 +23,8 @@ session = await client.create_session(
     permissions={"on_request": PermissionHandler.approve_all},  # read-only
     mcp={"servers": {"github": github}},
     tools={"available_tools": ToolSet().add_mcp("github-list_issues")
-                                       .add_mcp("github-issue_read")}, ...)
+                                       .add_mcp("github-issue_read")})
+session.on(on_event)
 ```
 
 - An MCP server gets only the headers you give it. The example passes the

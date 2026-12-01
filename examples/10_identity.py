@@ -25,9 +25,10 @@ class BuildParams(BaseModel):
     build_id: int = Field(description="CI build number")
 
 
+# Read-only, so it needs no permission request; the data is fictional.
 @define_tool(description="Failed tests of CI build", skip_permission=True)
 async def get_failed_tests(params: BuildParams) -> dict:
-    return {"build": params.build_id, "failed": ["test_login"],  # fictional demo data
+    return {"build": params.build_id, "failed": ["test_login"],
             "error": "TimeoutError: auth service timed out after 30 s"}
 
 
@@ -51,8 +52,8 @@ async def main() -> None:
             session = await client.create_session(
                 github={"token": user_token()},                # runs as this user only
                 tools={"definitions": [get_failed_tests],
-                       "available_tools": ["custom:*"]},       # explicit allow-list
-                events={"on_event": on_event})
+                       "available_tools": ["custom:*"]})       # explicit allow-list
+            session.on(on_event)
             runtime_auth = await client.get_auth_status()
             session_auth = await session.rpc.git_hub_auth.get_status()
             print(f"runtime signed in: {runtime_auth.is_authenticated} · "

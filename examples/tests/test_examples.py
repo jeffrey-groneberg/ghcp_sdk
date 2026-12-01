@@ -84,6 +84,9 @@ class FakeSession:
             usage=SimpleNamespace(get_metrics=AsyncMock(return_value=SimpleNamespace(
                 total_nano_aiu=0, ai_credits_status=None, total_premium_request_cost=0))))
 
+    def on(self, handler):
+        return lambda: None
+
     async def send_and_wait(self, prompt, timeout=60):
         return None
 

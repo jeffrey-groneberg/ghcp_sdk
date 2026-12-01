@@ -34,8 +34,8 @@ async def main(repo: str = "microsoft/copilot-sdk") -> None:
             permissions={"on_request": PermissionHandler.approve_all},  # read-only
             mcp={"servers": {"github": github}},
             tools={"available_tools": ToolSet().add_mcp("github-list_issues")
-                                               .add_mcp("github-issue_read")},
-            events={"on_event": on_event})
+                                               .add_mcp("github-issue_read")})
+        session.on(on_event)
         reply = await session.send_and_wait(
             f'List the 3 newest open issues labeled "enhancement" in {repo}: '
             "number and title only.", timeout=180)

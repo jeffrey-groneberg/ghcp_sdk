@@ -28,9 +28,10 @@ session = await client.create_session(
     events={"streaming": True, "on_event": on_event})
 ```
 
-- `create_session` registers the `events.on_event` handler before it returns,
-  so the handler sees every event of the first prompt; `session.on(handler)`
-  adds a handler later.
+- `create_session` registers the `events.on_event` handler before it creates
+  the session, so the handler also sees the events sent during creation;
+  `session.on(handler)` adds a handler afterwards, as examples 05, 10 and 13
+  do before their first prompt.
 - `events.streaming` turns on the `AssistantMessageDeltaData` chunks; without
   it you get only the final message.
 - The handler matches on the event's typed data: `ToolExecutionStartData`,

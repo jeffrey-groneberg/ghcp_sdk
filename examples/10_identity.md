@@ -22,8 +22,8 @@ client = CopilotClient(
 session = await client.create_session(
     github={"token": user_token()},                # runs as this user only
     tools={"definitions": [get_failed_tests],
-           "available_tools": ["custom:*"]},       # explicit allow-list
-    ...)
+           "available_tools": ["custom:*"]})       # explicit allow-list
+session.on(on_event)
 ```
 
 - `mode="empty"` turns off the host's shell, files and default tools, as well

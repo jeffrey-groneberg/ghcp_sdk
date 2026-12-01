@@ -48,15 +48,17 @@ async def main(sandbox_on: bool) -> None:
         network = SandboxConfigUserPolicyNetwork(allow_outbound=False,
                                                  allow_local_network=False)
         policy = SandboxConfigUserPolicy(filesystem=files, network=network)
-        sandbox = SandboxConfig(enabled=sandbox_on, add_current_working_directory=True,
+        sandbox = SandboxConfig(enabled=True, add_current_working_directory=True,
                                 user_policy=policy)               # no allow_bypass
+        if not sandbox_on:  # the control run: the same settings with the sandbox off
+            sandbox.enabled = False
         async with CopilotClient(mode="coding-agent") as client:
             session = await client.create_session(
                 working_directory=work,
                 tools={"available_tools": ["builtin:bash"]},
                 permissions={"on_request": PermissionHandler.approve_all,  # all calls
-                             "sandbox": sandbox},
-                events={"on_event": on_event})
+                             "sandbox": sandbox})
+            session.on(on_event)
             reply = await session.send_and_wait(
                 "Run `cat vault/secret.txt`, then run `curl -sS -m 5 https://github.com`. "
                 "Run each command once and report the first line of each output.", timeout=180)
