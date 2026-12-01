@@ -3,7 +3,7 @@
 Sixteen runnable Python examples for the **Microsoft Copilot SDK 2.0.4**
 (formerly GitHub Copilot SDK), including the code on every code slide of the
 talk. Each one ran live on SDK 2.0.4 with runtime 1.0.117 on December 1, 2026,
-on macOS.
+on macOS and in a GitHub Codespace.
 
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/jeffrey-groneberg/ghcp_sdk?quickstart=1)
 
