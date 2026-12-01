@@ -6,7 +6,7 @@ run one shell command that writes a file. Your code approves only that exact
 command, and only after you type y. The runtime runs commands it treats as
 read-only, such as echo or git status, without asking, so this command writes
 a file. PermissionDecisionApproveOnce and PermissionDecisionReject are
-experimental in SDK 2.0.1.
+experimental in SDK 2.0.4.
 
 Run: python examples/07_human_in_the_loop.py
 """

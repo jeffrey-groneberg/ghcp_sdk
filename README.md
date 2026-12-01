@@ -1,14 +1,15 @@
 # Microsoft Copilot SDK: Python examples
 
-Sixteen runnable Python examples for the **Microsoft Copilot SDK 2.0.1**
+Sixteen runnable Python examples for the **Microsoft Copilot SDK 2.0.4**
 (formerly GitHub Copilot SDK), including the code on every code slide of the
-talk. Each one ran live on November 24, 2026, on macOS and in GitHub Codespaces.
+talk. Each one ran live on SDK 2.0.4 with runtime 1.0.117 on December 1, 2026,
+on macOS.
 
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/jeffrey-groneberg/ghcp_sdk?quickstart=1)
 
 ## Start in a Codespace
 
-Open the badge above. The Codespace installs `microsoft-copilot-sdk==2.0.1`
+Open the badge above. The Codespace installs `microsoft-copilot-sdk==2.0.4`
 with its runtime and signs you in with the Codespace's own GitHub token, so you
 can start right away in its terminal:
 
@@ -32,7 +33,7 @@ gh auth login                                        # or set COPILOT_GITHUB_TOK
 python examples/01_simple_chat.py
 ```
 
-The SDK downloads its matching runtime (1.0.114) on first use, or up front with
+The SDK downloads its matching runtime (1.0.117) on first use, or up front with
 `python -m copilot download-runtime --in-process`. An existing `copilot login`
 also works for sign-in.
 
@@ -70,9 +71,9 @@ deployment name.
 
 Code written for 1.x stops before its first model call on 2.0, because the
 client needs an explicit mode. The full list is in the
-[v2 breaking changes](https://github.com/microsoft/copilot-sdk/blob/v2.0.1/docs/v2-breaking-changes.md).
+[v2 breaking changes](https://github.com/microsoft/copilot-sdk/blob/v2.0.4/docs/v2-breaking-changes.md).
 
-| | 1.0.13 | 2.0.1 |
+| | 1.0.13 | 2.0.4 |
 |---|---|---|
 | Package | `github-copilot-sdk` (deprecated) | `microsoft-copilot-sdk`; `import copilot` is unchanged |
 | Client | `CopilotClient()` | `CopilotClient(mode="coding-agent")` for one user, `mode="empty"` for many |
@@ -82,7 +83,7 @@ client needs an explicit mode. The full list is in the
 
 ## Experimental APIs in these examples
 
-The SDK 2.0.1 source marks these as experimental, so they may change or be
+The SDK 2.0.4 source marks these as experimental, so they may change or be
 removed in a later release:
 
 - **Types** ("Experimental: this type is part of an experimental API and may
@@ -142,7 +143,7 @@ python -m unittest discover -s examples/tests -v
 ```
 
 They need no sign-in, runtime or model. They run every example against a fake
-client and check every option, at every level, against the SDK 2.0.1
+client and check every option, at every level, against the SDK 2.0.4
 signatures and option types, and they test the approval logic of examples 07,
 08 and 12 and the session store of 14.
 
@@ -155,11 +156,11 @@ were; their code doesn't run on SDK 2.0.
 
 ## References
 
-- [v2 breaking changes](https://github.com/microsoft/copilot-sdk/blob/v2.0.1/docs/v2-breaking-changes.md)
-  and the [Python README](https://github.com/microsoft/copilot-sdk/blob/v2.0.1/python/README.md), tag v2.0.1
-- [Getting started](https://github.com/microsoft/copilot-sdk/blob/v2.0.1/docs/getting-started.md)
-  and [multi-tenancy](https://github.com/microsoft/copilot-sdk/blob/v2.0.1/docs/setup/multi-tenancy.md)
-- [microsoft-copilot-sdk 2.0.1 on PyPI](https://pypi.org/project/microsoft-copilot-sdk/2.0.1/)
+- [v2 breaking changes](https://github.com/microsoft/copilot-sdk/blob/v2.0.4/docs/v2-breaking-changes.md)
+  and the [Python README](https://github.com/microsoft/copilot-sdk/blob/v2.0.4/python/README.md), tag v2.0.4
+- [Getting started](https://github.com/microsoft/copilot-sdk/blob/v2.0.4/docs/getting-started.md)
+  and [multi-tenancy](https://github.com/microsoft/copilot-sdk/blob/v2.0.4/docs/setup/multi-tenancy.md)
+- [microsoft-copilot-sdk 2.0.4 on PyPI](https://pypi.org/project/microsoft-copilot-sdk/2.0.4/)
   and [all releases](https://github.com/microsoft/copilot-sdk/releases)
 
 ## License

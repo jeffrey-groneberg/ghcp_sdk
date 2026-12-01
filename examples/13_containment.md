@@ -1,6 +1,6 @@
 # 13 · Containment
 
-Deck slide 33 · [Source](13_containment.py) · [SandboxConfig and its policy types](https://github.com/microsoft/copilot-sdk/blob/v2.0.1/python/copilot/_generated/rpc.py)
+Deck slide 33 · [Source](13_containment.py) · [SandboxConfig and its policy types](https://github.com/microsoft/copilot-sdk/blob/v2.0.4/python/copilot/_generated/rpc.py)
 
 The permission handler approves every request, so only the sandbox can stop a
 command. It still blocks reading the vault and reaching the network.
@@ -37,7 +37,7 @@ session = await client.create_session(
 - macOS uses its built-in sandbox; Linux uses Bubblewrap. In a dev container
   or Codespace, Bubblewrap needs the `securityOpt` settings in
   [.devcontainer/devcontainer.json](../.devcontainer/devcontainer.json).
-- `SandboxConfig` and its policy types are experimental in SDK 2.0.1; no
+- `SandboxConfig` and its policy types are experimental in SDK 2.0.4; no
   feature flag was needed in our runs.
 
 ## What the sandbox covers

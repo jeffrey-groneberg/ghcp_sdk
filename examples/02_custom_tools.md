@@ -1,6 +1,6 @@
 # 02 · Custom tool
 
-Deck slide 19 · [Source](02_custom_tools.py) · [Tools in the Python README](https://github.com/microsoft/copilot-sdk/blob/v2.0.1/python/README.md#tools)
+Deck slide 19 · [Source](02_custom_tools.py) · [Tools in the Python README](https://github.com/microsoft/copilot-sdk/blob/v2.0.4/python/README.md#tools)
 
 A custom tool is a typed Python function that runs in your process. This one
 returns fictional CI results.

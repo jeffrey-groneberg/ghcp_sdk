@@ -1,6 +1,6 @@
 # 12 · Approval in code
 
-Deck slide 32 · [Source](12_approval.py) · [Pre-tool-use hook](https://github.com/microsoft/copilot-sdk/blob/v2.0.1/docs/hooks/pre-tool-use.md) · [Permission handling](https://github.com/microsoft/copilot-sdk/blob/v2.0.1/python/README.md#permission-handling)
+Deck slide 32 · [Source](12_approval.py) · [Pre-tool-use hook](https://github.com/microsoft/copilot-sdk/blob/v2.0.4/docs/hooks/pre-tool-use.md) · [Permission handling](https://github.com/microsoft/copilot-sdk/blob/v2.0.4/python/README.md#permission-handling)
 
 Two checks run before a command: a hook with a block list, then an approval
 function that accepts only one exact command.
@@ -39,7 +39,7 @@ def on_permission(request, invocation):
   It passes the hook, and the exact match rejects it. A block list misses
   variants; an exact match lets none through.
 - `PermissionDecisionApproveOnce` and `PermissionDecisionReject` are
-  experimental in SDK 2.0.1.
+  experimental in SDK 2.0.4.
 
 ## Output from a live run
 

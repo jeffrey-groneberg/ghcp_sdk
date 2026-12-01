@@ -1,6 +1,6 @@
 # 04 · Hooks
 
-[Source](04_hooks.py) · [Hooks](https://github.com/microsoft/copilot-sdk/blob/v2.0.1/docs/features/hooks.md) · [Pre-tool-use hook](https://github.com/microsoft/copilot-sdk/blob/v2.0.1/docs/hooks/pre-tool-use.md)
+[Source](04_hooks.py) · [Hooks](https://github.com/microsoft/copilot-sdk/blob/v2.0.4/docs/features/hooks.md) · [Pre-tool-use hook](https://github.com/microsoft/copilot-sdk/blob/v2.0.4/docs/hooks/pre-tool-use.md)
 
 Hooks run your code at fixed points of the agent loop. This example traces
 every tool call: before it runs, after it succeeds and after it fails.

@@ -6,7 +6,7 @@ shell, files or default tools) and has no identity of its own. Each session
 gets one user's GitHub token and an explicit tool allow-list. Empty mode needs
 storage you name, here a per-tenant base directory. In production, pass
 github={"token_provider": ...} for short-lived tokens. session.rpc.git_hub_auth
-is experimental in SDK 2.0.1.
+is experimental in SDK 2.0.4.
 
 Run: python examples/10_identity.py
 """

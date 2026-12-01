@@ -8,7 +8,7 @@ storage or database client to keep journals there. Run it twice: the second
 process resumes the session from your store alone. Empty mode accepts
 session_fs as its storage. SessionFSReaddirWithTypesEntry and
 SessionFSReaddirWithTypesEntryType (an alias of DebugCollectLogsEntryKind) are
-experimental in SDK 2.0.1.
+experimental in SDK 2.0.4.
 
 Run:
     python examples/14_session_fs.py create

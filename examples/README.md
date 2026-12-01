@@ -1,6 +1,6 @@
 # Examples: how to run them
 
-Microsoft Copilot SDK 2.0.1 (formerly GitHub Copilot SDK), runtime 1.0.114,
+Microsoft Copilot SDK 2.0.4 (formerly GitHub Copilot SDK), runtime 1.0.117,
 Python 3.11 or later. Setup and sign-in are in the [main README](../README.md).
 
 Run every command from the repository root. Each numbered file stands alone,
@@ -22,7 +22,7 @@ printing.
 | 24 | Identity | `python examples/10_identity.py` | `runtime signed in: False · session signed in: True (token)`, then `Tool 'bash' does not exist.` |
 | 25 | Durable sessions | `python examples/06_session_resume.py create team-assistant-01`, then `resume team-assistant-01` | `OK`, then, from a new process, `AMBER-4711` |
 | 25 | sessionFs | `python examples/14_session_fs.py create`, then `resume` | The same, with the journal only in your own store |
-| 29 | Connections | `python examples/11_connections.py inprocess`, `stdio` or `server` | `inprocess: 1.0.114, protocol 4`, and so on |
+| 29 | Connections | `python examples/11_connections.py inprocess`, `stdio` or `server` | `inprocess: 1.0.117, protocol 4`, and so on |
 | 30 | Billing | `python examples/15_cost.py` | The tokens and AI credits of each model call, then the session's total |
 | 32 | Approval in code | `python examples/12_approval.py` | Run 1: the hook denies `rm -rf build`. Run 2: `rm -r -f build` passes the hook and the approval rejects it |
 | 33 | Containment | `python examples/13_containment.py`, then add `--no-sandbox` | `Operation not permitted` (on Linux: `No such file or directory`) and `Could not resolve host`, then `[host] the secret reached the agent: False`; the control run prints `True` |
@@ -53,7 +53,7 @@ Then run `python examples/11_connections.py server` in a second terminal. On
 Windows, run `python -m copilot download-runtime` and start the
 `copilot-runtime.exe` it names. The server signs in the same way as the
 examples and listens only on 127.0.0.1; to serve other hosts, see
-[backend services](https://github.com/microsoft/copilot-sdk/blob/v2.0.1/docs/setup/backend-services.md).
+[backend services](https://github.com/microsoft/copilot-sdk/blob/v2.0.4/docs/setup/backend-services.md).
 
 ## Conventions
 

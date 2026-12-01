@@ -1,6 +1,6 @@
 # 16 · Skills
 
-[Source](16_skills.py) · [Skill](skills/pr-description/SKILL.md) · [Skills](https://github.com/microsoft/copilot-sdk/blob/v2.0.1/docs/features/skills.md)
+[Source](16_skills.py) · [Skill](skills/pr-description/SKILL.md) · [Skills](https://github.com/microsoft/copilot-sdk/blob/v2.0.4/docs/features/skills.md)
 
 A skill is a folder with a `SKILL.md` file: instructions the agent loads when
 it needs them. This one writes pull request descriptions in a fixed format.

@@ -1,6 +1,6 @@
 # 03 · Custom agents
 
-Deck slide 21 · [Source](03_custom_agents.py) · [Custom agents](https://github.com/microsoft/copilot-sdk/blob/v2.0.1/docs/features/custom-agents.md)
+Deck slide 21 · [Source](03_custom_agents.py) · [Custom agents](https://github.com/microsoft/copilot-sdk/blob/v2.0.4/docs/features/custom-agents.md)
 
 One session, two roles: a reviewer that only reads and a fixer that may edit.
 They work on a disposable demo repository whose `calc.py` has a planted bug:
@@ -31,7 +31,7 @@ await session.rpc.agent.select(AgentSelectRequest(name="fixer"))
   tools. `agents.selected` picks the first one.
 - `session.rpc.agent.select` switches the agent mid-conversation, and the
   history stays. The `AgentApi` group (`session.rpc.agent`) and
-  `AgentSelectRequest` are experimental in SDK 2.0.1.
+  `AgentSelectRequest` are experimental in SDK 2.0.4.
 - `_demo_repo.py` creates the repository in a temporary folder, so the fixer
   edits a disposable copy. `approve_all` approves every request, including edits
   outside that folder, so keep it to demos. The example prints `git diff` at

@@ -1,6 +1,6 @@
 # 06 · Durable sessions
 
-Deck slide 25 · [Source](06_session_resume.py) · [Session persistence](https://github.com/microsoft/copilot-sdk/blob/v2.0.1/docs/features/session-persistence.md)
+Deck slide 25 · [Source](06_session_resume.py) · [Session persistence](https://github.com/microsoft/copilot-sdk/blob/v2.0.4/docs/features/session-persistence.md)
 
 Run it twice, as two processes. The second process resumes the session by its
 ID and still knows the code word.

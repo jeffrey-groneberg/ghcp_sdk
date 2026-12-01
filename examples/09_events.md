@@ -1,6 +1,6 @@
 # 09 · Events
 
-Deck slide 18 · [Source](09_events.py) · [Streaming events](https://github.com/microsoft/copilot-sdk/blob/v2.0.1/docs/features/streaming-events.md)
+Deck slide 18 · [Source](09_events.py) · [Streaming events](https://github.com/microsoft/copilot-sdk/blob/v2.0.4/docs/features/streaming-events.md)
 
 Every step of the agent loop is an event. One handler prints each tool as it
 starts and the answer as it streams in.

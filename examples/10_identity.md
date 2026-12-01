@@ -1,6 +1,6 @@
 # 10 · Identity
 
-Deck slide 24 · [Source](10_identity.py) · [Multi-tenancy](https://github.com/microsoft/copilot-sdk/blob/v2.0.1/docs/setup/multi-tenancy.md) · [Authentication](https://github.com/microsoft/copilot-sdk/blob/v2.0.1/docs/auth/authenticate.md)
+Deck slide 24 · [Source](10_identity.py) · [Multi-tenancy](https://github.com/microsoft/copilot-sdk/blob/v2.0.4/docs/setup/multi-tenancy.md) · [Authentication](https://github.com/microsoft/copilot-sdk/blob/v2.0.4/docs/auth/authenticate.md)
 
 The pattern for a service with many users: each session runs as its user,
 with only the tools you allow.
@@ -38,7 +38,7 @@ session = await client.create_session(
 - `["custom:*"]` admits only your own tools, so when the model reaches for
   `bash`, the runtime answers that the tool doesn't exist.
 - The `GitHubAuthApi` group (`session.rpc.git_hub_auth`) and its
-  `SessionAuthStatus` result are experimental in SDK 2.0.1.
+  `SessionAuthStatus` result are experimental in SDK 2.0.4.
 
 ## Output from a live run
 

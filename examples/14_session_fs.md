@@ -1,6 +1,6 @@
 # 14 · Your storage
 
-Deck slide 25 (sessionFs) · [Source](14_session_fs.py) · [Session persistence](https://github.com/microsoft/copilot-sdk/blob/v2.0.1/docs/features/session-persistence.md) · [sessionFs](https://github.com/microsoft/copilot-sdk/blob/v2.0.1/docs/setup/multi-tenancy.md#sessionfs)
+Deck slide 25 (sessionFs) · [Source](14_session_fs.py) · [Session persistence](https://github.com/microsoft/copilot-sdk/blob/v2.0.4/docs/features/session-persistence.md) · [sessionFs](https://github.com/microsoft/copilot-sdk/blob/v2.0.4/docs/setup/multi-tenancy.md#sessionfs)
 
 With `session_fs`, the runtime keeps a session's journal and state files in
 storage you provide. Run it twice: the second process resumes the session from
@@ -38,7 +38,7 @@ async with CopilotClient(
 - Shell tools don't run through `session_fs`. Keep tenants in separate
   namespaces, and reconnect a resumed session to its own.
 - `SessionFSReaddirWithTypesEntry` and `SessionFSReaddirWithTypesEntryType`
-  (an alias of `DebugCollectLogsEntryKind`) are experimental in SDK 2.0.1.
+  (an alias of `DebugCollectLogsEntryKind`) are experimental in SDK 2.0.4.
 
 ## Output from a live run
 

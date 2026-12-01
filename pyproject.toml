@@ -6,7 +6,7 @@ readme = "README.md"
 license = "MIT"
 requires-python = ">=3.11"
 dependencies = [
-    "microsoft-copilot-sdk==2.0.1",
+    "microsoft-copilot-sdk==2.0.4",
     "pydantic>=2.11",
 ]
 

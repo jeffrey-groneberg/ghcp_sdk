@@ -5,7 +5,7 @@ The runtime sandbox denies a disposable vault folder. grep is asked to search
 it, the sandbox blocks the call, and because allow_bypass is on, the runtime
 asks your code whether this one call may run outside the sandbox. Only your y
 approves it. Example 13 shows the sandbox without any bypass. SandboxConfig and
-its policy types are experimental in SDK 2.0.1.
+its policy types are experimental in SDK 2.0.4.
 
 Run: python examples/08_sandbox.py
 """

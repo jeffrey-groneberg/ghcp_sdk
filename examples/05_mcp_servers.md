@@ -1,6 +1,6 @@
 # 05 · MCP servers
 
-Deck slide 20 · [Source](05_mcp_servers.py) · [MCP](https://github.com/microsoft/copilot-sdk/blob/v2.0.1/docs/features/mcp.md)
+Deck slide 20 · [Source](05_mcp_servers.py) · [MCP](https://github.com/microsoft/copilot-sdk/blob/v2.0.4/docs/features/mcp.md)
 
 GitHub's remote MCP server, read-only, with exactly two of its tools.
 

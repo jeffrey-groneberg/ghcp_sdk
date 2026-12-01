@@ -1,6 +1,6 @@
 # 11 · Connections
 
-Deck slide 29 · [Source](11_connections.py) · [In-process runtime](https://github.com/microsoft/copilot-sdk/blob/v2.0.1/docs/setup/in-process-runtime.md) · [Backend services](https://github.com/microsoft/copilot-sdk/blob/v2.0.1/docs/setup/backend-services.md)
+Deck slide 29 · [Source](11_connections.py) · [In-process runtime](https://github.com/microsoft/copilot-sdk/blob/v2.0.4/docs/setup/in-process-runtime.md) · [Backend services](https://github.com/microsoft/copilot-sdk/blob/v2.0.4/docs/setup/backend-services.md)
 
 One program, three ways to reach the runtime. Only the `runtime` argument
 changes.
@@ -47,10 +47,10 @@ client = CopilotClient(mode="coding-agent", runtime=CONNECTIONS[conn]())
 ## Output from a live run
 
 ```text
-inprocess: 1.0.114, protocol 4
+inprocess: 1.0.117, protocol 4
 connected
-stdio: 1.0.114, protocol 4
+stdio: 1.0.117, protocol 4
 connected
-server: 1.0.114, protocol 4
+server: 1.0.117, protocol 4
 connected
 ```

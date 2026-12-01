@@ -1,6 +1,6 @@
 # 07 · Human in the loop
 
-[Source](07_human_in_the_loop.py) · Python README: [permission handling](https://github.com/microsoft/copilot-sdk/blob/v2.0.1/python/README.md#permission-handling) and [user input requests](https://github.com/microsoft/copilot-sdk/blob/v2.0.1/python/README.md#user-input-requests)
+[Source](07_human_in_the_loop.py) · Python README: [permission handling](https://github.com/microsoft/copilot-sdk/blob/v2.0.4/python/README.md#permission-handling) and [user input requests](https://github.com/microsoft/copilot-sdk/blob/v2.0.4/python/README.md#user-input-requests)
 
 The agent asks you a question, then wants to run one shell command. Your code
 approves only that exact command, and only after you type `y`.
@@ -28,7 +28,7 @@ session = await client.create_session(
   event loop keeps running.
 - `on_permission` rejects every command except `COMMAND` without asking you,
   and asks for `y` before it approves that one. `PermissionDecisionApproveOnce`
-  and `PermissionDecisionReject` are experimental in SDK 2.0.1.
+  and `PermissionDecisionReject` are experimental in SDK 2.0.4.
 - The command writes `greeting.txt` in a temporary folder, so the host checks
   the result instead of trusting the model's report. The runtime runs commands
   it considers read-only, such as `echo` or `git status`, without a permission

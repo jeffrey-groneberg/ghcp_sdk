@@ -1,6 +1,6 @@
 # 01 · First app
 
-Deck slide 17 · [Source](01_simple_chat.py) · [Getting started](https://github.com/microsoft/copilot-sdk/blob/v2.0.1/docs/getting-started.md)
+Deck slide 17 · [Source](01_simple_chat.py) · [Getting started](https://github.com/microsoft/copilot-sdk/blob/v2.0.4/docs/getting-started.md)
 
 The whole program behind "Install. Sign in. First answer.": one question, one
 answer, no tools.

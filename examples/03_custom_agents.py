@@ -3,7 +3,7 @@ Example 03: custom agents give each role its own tools (deck slide 21).
 
 A reviewer (read-only tools) finds the bug in a disposable demo repository,
 then a fixer (view and edit) fixes it in the same session. The agent switch,
-session.rpc.agent.select with AgentSelectRequest, is experimental in SDK 2.0.1.
+session.rpc.agent.select with AgentSelectRequest, is experimental in SDK 2.0.4.
 
 Run: python examples/03_custom_agents.py
 """

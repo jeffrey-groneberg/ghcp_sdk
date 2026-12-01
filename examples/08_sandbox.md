@@ -1,6 +1,6 @@
 # 08 · Sandbox bypass
 
-[Source](08_sandbox.py) · [SandboxConfig and its policy types](https://github.com/microsoft/copilot-sdk/blob/v2.0.1/python/copilot/_generated/rpc.py)
+[Source](08_sandbox.py) · [SandboxConfig and its policy types](https://github.com/microsoft/copilot-sdk/blob/v2.0.4/python/copilot/_generated/rpc.py)
 
 The runtime sandbox denies a disposable vault folder. When `grep` tries to
 search it, the runtime asks your code whether this one call may run outside the
@@ -35,7 +35,7 @@ session = await client.create_session(
   are approved and run inside the sandbox.
 - The tool events show what happened: after `y`, `success=True` with the
   marker found; after `n`, `success=False`.
-- `SandboxConfig` and its policy types are experimental in SDK 2.0.1. No
+- `SandboxConfig` and its policy types are experimental in SDK 2.0.4. No
   feature flag was needed in our runs. Example 13 shows the sandbox without a
   bypass.
 
