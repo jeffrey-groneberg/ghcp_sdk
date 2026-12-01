@@ -33,8 +33,10 @@ async with CopilotClient(
   calls for your blob storage or database client.
 - Empty mode accepts `session_fs` as its storage, so the client needs no
   `base_directory`.
-- The session is detached (`async with session`) before the client stops,
-  because the last journal writes still go through your provider.
+- Leaving `async with CopilotClient(...)` detaches the session. The client
+  keeps it registered until the detach finishes, so the runtime's last journal
+  writes still reach your provider (SDK 2.0.2 and later; on 2.0.1 the example
+  had to detach the session itself first).
 - Shell tools don't run through `session_fs`. Keep tenants in separate
   namespaces, and reconnect a resumed session to its own.
 - `SessionFSReaddirWithTypesEntry` and `SessionFSReaddirWithTypesEntryType`
@@ -45,13 +47,13 @@ async with CopilotClient(
 ```text
 create team-assistant-journal-01: OK
   team-assistant-journal-01/session-state/checkpoints/index.md (172 bytes)
-  team-assistant-journal-01/session-state/events.jsonl (25805 bytes)
+  team-assistant-journal-01/session-state/events.jsonl (26730 bytes)
   team-assistant-journal-01/session-state/workspace.yaml (273 bytes)
 in the runtime's own session-state: False
 
 resume team-assistant-journal-01: AMBER-4711
   team-assistant-journal-01/session-state/checkpoints/index.md (172 bytes)
-  team-assistant-journal-01/session-state/events.jsonl (39076 bytes)
+  team-assistant-journal-01/session-state/events.jsonl (38952 bytes)
   team-assistant-journal-01/session-state/workspace.yaml (273 bytes)
 in the runtime's own session-state: False
 ```

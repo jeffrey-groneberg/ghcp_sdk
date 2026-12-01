@@ -69,8 +69,8 @@ examples and listens only on 127.0.0.1; to serve other hosts, see
   to show the sandbox.
 - **Cleanup**: leaving `async with CopilotClient(...)` stops the client and
   detaches its sessions. Their journals stay, which is why example 06 can
-  resume. Example 14 detaches its session first, because the journal writes
-  go through its own storage.
+  resume. In example 14 the last journal writes go through its own storage
+  while the session detaches, and the client waits for that.
 - **Waiting**: `send_and_wait(..., timeout=...)` raises `TimeoutError` when
   the time is up and returns `None` when the session went idle without an
   answer; the examples then print `no answer`.

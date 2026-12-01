@@ -109,10 +109,8 @@ async def main(step: str) -> None:
             session = await client.create_session(session_id=SESSION_ID, **options)
         else:
             session = await client.resume_session(SESSION_ID, **options)
-        # Detach before the client stops: the final journal writes still go through FolderFs.
-        async with session:
-            reply = await session.send_and_wait(PROMPTS[step], timeout=60)
-            print(f"{step} {SESSION_ID}: {reply.data.content if reply else 'no answer'}")
+        reply = await session.send_and_wait(PROMPTS[step], timeout=60)
+        print(f"{step} {SESSION_ID}: {reply.data.content if reply else 'no answer'}")
     for file in sorted((STORE / SESSION_ID).rglob("*")):
         if file.is_file():
             print(f"  {file.relative_to(STORE)} ({file.stat().st_size} bytes)")
